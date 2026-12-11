@@ -34,3 +34,8 @@ require("default.hypr.toggles")
 -- --app / Zoom webapp indicators still leave the current workspace.
 o.window({ title = ".*is sharing.*" }, { workspace = "special silent" })
 o.window({ initial_title = ".*is sharing.*" }, { workspace = "special silent" })
+
+-- iPython calculator popup. Same footprint as Omacalc (400×568), floating
+-- and centered. The launcher sets app-id ipython; class match is the
+-- initial class, so this applies when the window opens.
+o.window("^ipython$", { float = true, center = true, size = { 400, 568 } })

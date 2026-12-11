@@ -1,6 +1,10 @@
 hl.unbind("SUPER + SHIFT + A")
 o.bind("SUPER + SHIFT + A", "T3 Chat", 'omarchy-launch-webapp "https://t3.chat"')
 
+-- Was Calculator (omacalc). The desktop entry sets the ipython app-id,
+-- which the window rule in hyprland.lua floats at Omacalc's size.
+o.rebind("SUPER + SHIFT + Q", "iPython", "gtk-launch iPython")
+
 -- Keep only your personal keybinding overrides here. Add new bindings or
 -- unbind defaults before replacing them.
 
@@ -30,7 +34,6 @@ o.bind("SUPER + SHIFT + A", "T3 Chat", 'omarchy-launch-webapp "https://t3.chat"'
 -- o.bind("SUPER + SHIFT + S", nil, "omarchy-capture-screenshot")
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, "omarchy-shell shell toggle omarchy.emojis")
-
 
 -- Packaged omarchy.lua still binds SUPER+Tab to `tsk task tui-launch`.
 -- Unbind that and toggle the overlay until /usr/share/tsk is refreshed.

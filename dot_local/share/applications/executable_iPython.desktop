@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=iPython
+Comment=Interactive Python for quick calculations
+Exec=xdg-terminal-exec --app-id=ipython --title=iPython -e ipython --no-banner --no-confirm-exit
+Icon=omacalc
+Terminal=false
+Categories=Utility;Calculator;
+Keywords=calculator;calc;python;ipython;math;
+StartupNotify=true
+StartupWMClass=ipython
