@@ -2,7 +2,7 @@ hl.unbind("SUPER + SHIFT + A")
 o.bind("SUPER + SHIFT + A", "T3 Chat", 'omarchy-launch-webapp "https://t3.chat"')
 
 -- Was Calculator (omacalc). The desktop entry sets the ipython app-id,
--- which the window rule in hyprland.lua floats at Omacalc's size.
+-- which the window rule in hyprland.lua floats in a terminal shape.
 o.rebind("SUPER + SHIFT + Q", "iPython", "gtk-launch iPython")
 
 -- Keep only your personal keybinding overrides here. Add new bindings or

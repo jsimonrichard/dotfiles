@@ -35,7 +35,7 @@ require("default.hypr.toggles")
 o.window({ title = ".*is sharing.*" }, { workspace = "special silent" })
 o.window({ initial_title = ".*is sharing.*" }, { workspace = "special silent" })
 
--- iPython calculator popup. Same footprint as Omacalc (400×568), floating
--- and centered. The launcher sets app-id ipython; class match is the
--- initial class, so this applies when the window opens.
-o.window("^ipython$", { float = true, center = true, size = { 400, 568 } })
+-- iPython calculator popup. Floating and centered, wider than tall like a
+-- terminal (about 87×23) rather than Omacalc's tall keypad. The launcher sets
+-- app-id ipython; class match is the initial class, so this applies on open.
+o.window("^ipython$", { float = true, center = true, size = { 640, 420 } })

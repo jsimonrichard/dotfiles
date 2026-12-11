@@ -11,7 +11,7 @@ Omarchy already ships the desktop. This repo only tracks the Hyprland overrides 
   - Tighter gaps, master layout
   - Laptop + external monitor layout
   - Keybinding overrides (T3 Chat, iPython on Super+Shift+Q, [hypr-taskspace](https://github.com/jsimonrichard/hypr-taskspace))
-- **iPython** (`~/.local/share/applications/iPython.desktop`) — calculator-sized floating IPython. Super+Shift+Q opens it; the matching window rule is in `hyprland.lua`.
+- **iPython** (`~/.local/share/applications/iPython.desktop`) — floating IPython in a normal terminal shape. Super+Shift+Q opens it; the matching window rule is in `hyprland.lua`.
 - **window-switcher** (`~/.local/bin/window-switcher`) — pick an open Hyprland window with walker
 - **ocvpn** (`~/.local/bin/ocvpn`) — connect/disconnect OpenConnect VPN profiles, including external-browser SSO. Profiles are defined in `~/.config/ocvpn/profiles.json`; Purdue is the first entry. Only the tunnel step asks for privilege (`pkexec`).
 - **OpenConnect bar widget** (`~/.config/omarchy/plugins/jsimonrichard.openconnect/`) — Omarchy bar plugin that lists `ocvpn` profiles and toggles them. It only calls the `ocvpn` CLI.
